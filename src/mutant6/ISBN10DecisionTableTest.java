@@ -1,12 +1,12 @@
-package mutant4;
+package mutant6;
 
 import org.junit.Test;
 
-import static mutant4.ISBN10.isValidISBN;
+import static mutant6.ISBN10.isValidISBN;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
-public class ISBN10Test {
+public class ISBN10DecisionTableTest {
 
     @Test
     public void testVariant1_LengthNot10() {

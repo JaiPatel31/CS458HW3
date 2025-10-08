@@ -6,7 +6,7 @@ import static mutant3.ISBN10.isValidISBN;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
-public class ISBN10Test {
+public class ISBN10DecisionTableTest {
 
     @Test
     public void testVariant1_LengthNot10() {
